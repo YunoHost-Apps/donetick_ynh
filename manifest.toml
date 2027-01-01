@@ -7,7 +7,7 @@ name = "Donetick"
 description.en = "Managing tasks and chores"
 description.fr = "Gestion des tâches et des corvées"
 
-version = "0.1.91~ynh1"
+version = "1.1.92~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -65,12 +65,12 @@ ram.runtime = "100M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/donetick/donetick/releases/download/v0.1.91/donetick_Linux_x86_64.tar.gz"
-    amd64.sha256 = "1e294b0f55751d47b36583ef10efd878b8ebac1889932bf21d051c3e4bfcb862"
-    arm64.url = "https://github.com/donetick/donetick/releases/download/v0.1.91/donetick_Linux_arm64.tar.gz"
-    arm64.sha256 = "d105809afec8b3dcadf54f6c07e51771451f2283d73a84d4a50a92038dd93952"
-    armhf.url = "https://github.com/donetick/donetick/releases/download/v0.1.91/donetick_Linux_armv7.tar.gz"
-    armhf.sha256 = "43760b748a73be9ad96b6892ff3e71aa15877b5c5c6ebe329743445e98b9f5bb"
+    amd64.url = "https://github.com/donetick/donetick/releases/download/v1.1.92/donetick_Linux_x86_64.tar.gz"
+    amd64.sha256 = "cc225b133edd773267881f2a433177236c62552902aa7be75ac39d414709d7e1"
+    arm64.url = "https://github.com/donetick/donetick/releases/download/v1.1.92/donetick_Linux_arm64.tar.gz"
+    arm64.sha256 = "0c64b80db7d9a29eea1266d8d93c6173a52a04e268ef67058c85076d5d1782c4"
+    armhf.url = "https://github.com/donetick/donetick/releases/download/v1.1.92/donetick_Linux_armv7.tar.gz"
+    armhf.sha256 = "14b5197141f64886680a68c539af0316972d2ee99a1e137e5a9de0efbf5a0982"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^donetick_Linux_x86_64.tar.gz$"
